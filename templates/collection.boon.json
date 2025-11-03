@@ -1,0 +1,168 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "collection-header-image",
+      "settings": {
+        "enable_description": true,
+        "enable_image": false
+      }
+    },
+    "main_collection_list_hU9qKi": {
+      "type": "main-collection-list",
+      "blocks": {
+        "featured_collection_WWrnPt": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "boon-corner",
+            "altername": "",
+            "font_color": "#ffffff",
+            "bg_color_opacity": "#000000",
+            "opacity": 8
+          }
+        },
+        "featured_collection_QMHgCG": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "boon-accessorized-shelving-systems",
+            "altername": "",
+            "font_color": "#ffffff",
+            "bg_color_opacity": "#000000",
+            "opacity": 8
+          }
+        },
+        "featured_collection_PqqNwP": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "boon-accessories",
+            "altername": "",
+            "font_color": "#ffffff",
+            "bg_color_opacity": "#000000",
+            "opacity": 8
+          }
+        },
+        "featured_collection_GTEpWY": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "boon",
+            "altername": "",
+            "font_color": "#ffffff",
+            "bg_color_opacity": "#000000",
+            "opacity": 8
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_WWrnPt",
+        "featured_collection_QMHgCG",
+        "featured_collection_PqqNwP",
+        "featured_collection_GTEpWY"
+      ],
+      "custom_css": [
+        ".grid-wrapper {gap: 15px;}"
+      ],
+      "settings": {
+        "collection_list_width": "4",
+        "show_view_all": false,
+        "collection_button": "",
+        "slide_url": ""
+      }
+    },
+    "circular_collection_list_PTJ3Pm": {
+      "type": "circular-collection-list",
+      "blocks": {
+        "collection_item_ahj97Q": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "",
+            "custom_title": "4 Cube Storage",
+            "custom_link": "shopify://collections/4-cube",
+            "image": "shopify://shop_images/KBOON1015_BOON_Sq._2x2_-_Oak_7e56c68e-a893-468d-a310-7bba4955f3ac.jpg",
+            "font_color": "#000000",
+            "bg_color": "#ffffff"
+          }
+        },
+        "collection_item_YCKBgK": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "",
+            "custom_title": "6 Cube Storage",
+            "custom_link": "shopify://collections/6-cube",
+            "image": "shopify://shop_images/BOON_Combo_-_White_Lifestyle_ca07821b-782f-44d1-833a-27539a837c2f.jpg",
+            "font_color": "#000000",
+            "bg_color": "#ffffff"
+          }
+        },
+        "collection_item_yFipLy": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "",
+            "custom_title": "8 Cube Storage",
+            "custom_link": "shopify://collections/8-cube",
+            "image": "shopify://shop_images/KBOON2019_BOON_Rect._2x4_-_Oak_0160ad23-ed05-48f9-8230-1bbbe3ef08b8.jpg",
+            "font_color": "#000000",
+            "bg_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "collection_item_ahj97Q",
+        "collection_item_YCKBgK",
+        "collection_item_yFipLy"
+      ],
+      "name": "Circular Collection List",
+      "settings": {}
+    },
+    "product-grid": {
+      "type": "collections-template",
+      "blocks": {
+        "filter-sort": {
+          "type": "filter-sort",
+          "settings": {
+            "enable_filtering": true,
+            "enable_sorting": true
+          }
+        },
+        "product-grid": {
+          "type": "product-grid",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "filter-sort",
+        "product-grid"
+      ],
+      "custom_css": [
+        ".nav-link {padding-top: 8px; padding-bottom: 8px;}",
+        "form {font-size: small;}",
+        ".filter-form .ss-main .ss-single-selected {height: auto;}",
+        ".ss-main .ss-single-selected .placeholder {padding-top: 5px; padding-bottom: 5px;}",
+        ".mobile-version-filter-form {padding: 25px;}",
+        ".active-facets-button {padding: 2px 10px;}"
+      ],
+      "settings": {
+        "product_limit": 50,
+        "show_rating": true,
+        "image_ratio": "square",
+        "show_secondary_image": true,
+        "col_row_size": "3",
+        "preorder_enabled": false,
+        "new_enabled": false
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "main_collection_list_hU9qKi",
+    "circular_collection_list_PTJ3Pm",
+    "product-grid"
+  ]
+}
